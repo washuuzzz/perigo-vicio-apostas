@@ -1,0 +1,323 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f4f5;
+    font-family: Arial, sans-serif;
+    /* Adicionei uma fonte padrão */
+    height: 100%;
+    border-bottom: #12324a;
+    display: flex;
+    flex-direction: column;
+}
+
+div.page {
+    height: 100%;
+    /* ocupa a altura da viewport */
+    display: flex;
+    flex-direction: column;
+    /* empilha header, main, footer */
+}
+
+main {
+    flex: 1;
+    /* cresce e empurra o footer para baixo */
+}
+
+
+header.topo {
+    background-color: #12324a;
+    padding: 24px;
+    text-align: center;
+    font-size: small;
+}
+
+.titulo-site {
+    color: #ffffff;
+}
+
+nav.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    background-color: #e6e9f0;
+    padding: 10px 20px;
+    /* Ajuste leve no padding */
+    margin-bottom: 16px;
+    justify-content: center;
+    /* Centralizar menu */
+}
+
+.menu a {
+    text-decoration: none;
+    color: #12324a;
+    font-weight: 600;
+    cursor: pointer;
+    /* Para indicar que é clicável */
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+/* --- CLASSE NOVA: Controla a visibilidade dos passos --- */
+.secao-passo {
+    display: none;
+    /* Esconde tudo por padrão */
+    /* Animação suave (opcional) */
+    animation: fadeIn 0.5s;
+}
+
+.secao-passo.ativo {
+    display: block;
+    /* Mostra apenas o que tem a classe 'ativo' */
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+main {
+    flex: 1;
+    /* ocupa o espaço disponível e empurra o footer para baixo */
+}
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f4f5;
+    font-family: Arial, sans-serif;
+    border-bottom: #12324a;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+/* Estilos originais das seções mantidos */
+section.introducao {
+    width: 90%;
+    margin: 0 auto 24px auto;
+    /* Centralizado */
+    background-color: #f3d6b3;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+section.conceito {
+    width: 90%;
+    margin: 0 auto 24px auto;
+    background-color: #D1D5DC;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+section.desenvolvimento {
+    width: 90%;
+    margin: 0 auto 24px auto;
+    background-color: #f7e0e0;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+section.sintomas {
+    width: 90%;
+    margin: 0 auto 24px auto;
+    background-color: #ffe9c7;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+section.impactos {
+    width: 90%;
+    margin: 0 auto 24px auto;
+    background-color: #e4d9f5;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+section.bets {
+    width: 90%;
+    margin: 0 auto 24px auto;
+    background-color: #d7f0f2;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+table.tabela-bets {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: white;
+    /* Para melhor leitura */
+}
+
+table.tabela-bets th,
+table.tabela-bets td {
+    border: 1px solid #7f8c8d;
+    padding: 8px;
+}
+
+section.tratamento {
+    width: 90%;
+    margin: 0 auto 24px auto;
+    background-color: #f0d9ff;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+section.conclusao {
+    width: 90%;
+    margin: 0 auto 24px auto;
+    background-color: #e0f1e5;
+    padding: 24px;
+    border-radius: 12px;
+}
+
+/* --- ESTILOS DOS NOVOS BOTÕES --- */
+.container-botoes {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding-top: 20px;
+}
+
+.btn-nav {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-proximo {
+    background-color: #12324a;
+    color: white;
+    margin-left: auto;
+    /* Empurra para a direita se estiver sozinho */
+}
+
+.btn-proximo:hover {
+    background-color: #1c4b6e;
+}
+
+.btn-anterior {
+    background-color: #95a5a6;
+    color: white;re
+}
+
+.btn-anterior:hover {
+    background-color: #7f8c8d;
+}
+
+footer.rodape {
+    align-content: flex-end;
+    background-color: #12324a;
+    color: #e5ecf5;
+    padding: 16px;
+    margin-top: 40px;
+}
+
+.rodape table {
+    border-collapse: collapse;
+    margin: 0 auto;
+    width: 90%;
+}
+
+.rodape td {
+    padding: 6px 18px;
+}
+
+.rodape a {
+    color: #cfe3ff;
+    text-decoration: none;
+}
+
+.rodape a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+/* --- Calculadora  ---*/
+/* CSS Básico incorporado para funcionar direto */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.cartao-resultado {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    border-top: 10px solid #12324a; /* Cor do topo */
+}
+
+h1 { color: #12324a; margin-bottom: 10px; }
+
+.porcentagem {
+    font-size: 4em;
+    font-weight: bold;
+    color: #12324a;
+    margin: 0;
+}
+
+.texto-pequeno { color: #666; font-size: 0.9em; }
+
+/* A caixa colorida que muda conforme o risco */
+.badge-risco {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+    margin: 20px 0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.mensagem {
+    font-size: 1.1em;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.btn-voltar {
+    text-decoration: none;
+    background-color: #12324a;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 6px;
+    transition: background 0.3s;
+}
+
+.btn-voltar:hover { background-color: #2c3e50;
+}

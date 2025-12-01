@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado da Análise</title>
+    <link rel="stylesheet"
+href="{{url_for('static',
+filename='style.css')}}">
+    </head> <body>
+
+    <div class="cartao-resultado">
+        <h1>Resultado da Análise</h1>
+        <p class="texto-pequeno">Você compromete da sua renda:</p>
+
+        <div class="porcentagem">{{ pct }}%</div>
+
+        <div class="badge-risco" style="background-color: {{ cor_texto }};">
+            {{ nivel_risco }}
+        </div>
+
+        <div class="mensagem">
+            {{ mensagem_orientacao }}
+        </div>
+
+        <a href="/" class="btn-voltar">Refazer Teste</a>
+    </div>
+
+</body>
+</html>
