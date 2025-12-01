@@ -91,4 +91,5 @@ def calcular_risco():
         return "Erro: Digite apenas números válidos (use ponto em vez de vírgula)."
 
 # --- INICIALIZAÇÃO DO SERVIDOR ---
-app.run(debug=True)
+if __name__ == '__main__':
+    app.run(debug=True)
